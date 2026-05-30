@@ -3,9 +3,13 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "npm run start --prefix mobile",
+    "start": "npm run start --prefix mobile",
+    "ios": "npm run ios --prefix mobile",
+    "android": "npm run android --prefix mobile",
+    "dev:web": "next dev",
+    "build:web": "next build",
+    "start:web": "next start",
     "lint": "eslint"
   },
   "dependencies": {
